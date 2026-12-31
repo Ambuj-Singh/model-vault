@@ -8,7 +8,7 @@
 
 MODEL VAULT manages model files. Use a separate inference engine to run them. The standalone executable needs neither a Python installation nor a GPU.
 
-[Quick start](#quick-start) · [Discovery](#find-a-model) · [Downloads](#manage-downloads) · [GGUF](#multipart-gguf) · [Library](#my-vault) · [Settings](#settings) · [Troubleshooting](#troubleshooting) · [Build](#build-and-verify)
+[Quick start](#quick-start) · [Screenshots](#screenshots) · [Discovery](#find-a-model) · [Downloads](#manage-downloads) · [GGUF](#multipart-gguf) · [Library](#my-vault) · [Settings](#settings) · [Troubleshooting](#troubleshooting) · [Build](#build-and-verify)
 
 ## Quick start
 
@@ -19,6 +19,16 @@ MODEL VAULT manages model files. Use a separate inference engine to run them. Th
 5. **Check the result.** Follow progress in **Downloads**. After completion, select the row and click **Verify**. Open **My Vault** and double-click a model to view its metadata or open its folder.
 
 **Tip** — Hover over an icon for its full action name. The activity strip shows when a scan, refresh, search, verification or merge is in progress. **Activity Logs** lists timestamped events and errors.
+
+## Screenshots
+
+These screenshots use a demo library and simulated transfers. Select an image to see it at full size.
+
+[![Green Phosphor dashboard showing disk usage, transfer speed and network download speed](docs/screenshots/dashboard.png)](docs/screenshots/dashboard.png)
+
+| Downloads · Ice Blue | My Vault · Amber Terminal |
+| --- | --- |
+| [![Download queue showing active, paused and completed transfers](docs/screenshots/downloads.png)](docs/screenshots/downloads.png) | [![Model library showing formats, sizes, integrity checks and favorites](docs/screenshots/library.png)](docs/screenshots/library.png) |
 
 ## Dashboard
 
