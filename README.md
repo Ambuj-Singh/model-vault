@@ -169,6 +169,10 @@ $process.ExitCode
 
 The packaged self-test opens a temporary vault, exercises the Qt startup, checks provider imports and verifies inventory generation. A zero exit code indicates success. The transfer tests use loopback HTTP and generated data. They exercise a severed connection, actual process termination, changed validators, refused ranges, corrupted data, simulated storage removal, storage remapping and file preservation. Physical hot unplugging and a full Windows reboot require hardware testing.
 
+## License
+
+MODEL VAULT's original code is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). This applies to the original MODEL VAULT code in [v1.1.0-beta.1](https://github.com/Ambuj-Singh/model-vault/tree/v1.1.0-beta.1) as well. Third-party components retain their own licenses.
+
 ### Bundled components
 
 The Windows build includes the CPU version of the llama.cpp GGUF utility. See the bundled [llama.cpp license](tools/llama/LICENSE) and [LLVM OpenMP license](tools/llama/LICENSE-LLVM-OpenMP). Downloaded models have their own publisher terms.
