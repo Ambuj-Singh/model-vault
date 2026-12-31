@@ -1,0 +1,29 @@
+{
+  "failspy/Llama-3-8B-Instruct-abliterated": {
+    "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "base_organization": "Meta",
+    "tuning_organization": "failspy",
+    "classification": [
+      "Abliterated"
+    ],
+    "model_card_source": "https://huggingface.co/failspy/Llama-3-8B-Instruct-abliterated"
+  },
+  "huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2": {
+    "base_model": "Qwen/Qwen2.5-7B-Instruct",
+    "tuning_organization": "huihui-ai",
+    "classification": [
+      "Abliterated",
+      "Uncensored"
+    ],
+    "model_card_source": "https://huggingface.co/huihui-ai/Qwen2.5-7B-Instruct-abliterated-v2"
+  },
+  "mradermacher/Huihui-Qwen3.5-27B-abliterated-i1-GGUF": {
+    "parent_model": "huihui-ai/Huihui-Qwen3.5-27B-abliterated",
+    "quantization_publisher": "mradermacher",
+    "classification": [
+      "Abliterated",
+      "Quantized"
+    ],
+    "model_card_source": "https://huggingface.co/mradermacher/Huihui-Qwen3.5-27B-abliterated-i1-GGUF"
+  }
+}

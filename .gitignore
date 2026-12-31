@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+
+
+.ruff_cache/
+.env
+.env.*
+*.db
+*.db-*
+*.part
+AI_MODEL_VAULT/

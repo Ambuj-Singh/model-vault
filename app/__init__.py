@@ -1,0 +1,1 @@
+"""MODEL VAULT desktop application."""
